@@ -1,0 +1,5 @@
+.box {
+    display: inline;/* ignorado */
+    background: #eee;
+    border: 1px solid #000;
+  }

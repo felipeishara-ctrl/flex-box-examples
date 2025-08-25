@@ -1,0 +1,39 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 700px;
+  border: 3px solid red;
+}
+
+.box {
+  width: 200px;
+  height: 200px;
+  border: 3px solid #000;
+  margin: 10px;
+  font-size: 60pt;
+}
+
+/* testes
+
+1)
+flex-direction: column;
+flex-direction: row-reverse;
+flex-direction: column-reverse;
+
+
+// Margin auto para "empurrar" o item para o fim de um container
+
+2)
+.left-auto{
+  margin-left: auto;
+}
+
+.top-auto{
+  margin-left: auto;
+}
+
+
+3)
+// Testar não definir width/height
+
+*/

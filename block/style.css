@@ -1,0 +1,10 @@
+.box {
+    display: block;
+    height: 100px; 
+    width: 100px;
+    background: #eee;
+    border: 1px solid #000;
+    margin-bottom: 100px;
+    text-align: center;
+    line-height: 100px;
+}
